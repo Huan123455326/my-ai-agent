@@ -1,0 +1,3 @@
+streamlit==1.45.1
+dashscope==1.25.2
+requests>=2.31.0
